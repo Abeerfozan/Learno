@@ -1,0 +1,80 @@
+name: learno
+description: "Learno - AI-Powered Educational App for Kids"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: 0.20.2
+
+  # UI
+  cupertino_icons: ^1.0.8
+  
+  # HTTP client
+  http: ^1.2.0
+  
+  # Text-to-Speech (Learno speaks)
+  flutter_tts: ^4.2.5
+  
+  # Speech-to-Text (Child speaks)
+  speech_to_text: ^7.0.0
+  
+  # Permission handling
+  permission_handler: ^12.0.1
+  
+  # Local storage (student data)
+  shared_preferences: ^2.2.3
+  
+  # UUID generation (student ID)
+  uuid: ^4.4.2
+
+  # Image caching (persists images across app restarts)
+  cached_network_image: ^3.3.0
+
+  # Auth - secure token storage
+  flutter_secure_storage: ^10.0.0
+
+  # Auth - HTTP client with interceptors (token refresh)
+  dio: ^5.4.0
+
+  # Charts for parent analytics
+  fl_chart: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  generate: true
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Recoleta
+      fonts:
+        - asset: assets/fonts/fonnts.com-recoleta-semibold.otf
+          weight: 600
+        - asset: assets/fonts/fonnts.com-recoletaalt-black.otf
+          weight: 900
+    - family: ThmanyahSans
+      fonts:
+        - asset: assets/fonts/thmanyahsans-Black.otf
+          weight: 900
+        - asset: assets/fonts/thmanyahsans-Medium.otf
+          weight: 500
+    - family: NotoSans
+      fonts:
+        - asset: assets/fonts/NotoSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/NotoSansArabic-Regular.ttf
+          weight: 400
